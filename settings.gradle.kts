@@ -27,7 +27,7 @@ dependencyResolutionManagement {
             library("cloudPaper", "org.incendo", "cloud-paper").version("2.0.1")
             library("cloudAnnotations", "org.incendo", "cloud-annotations").version("2.1.0")
             library("cloudExtras", "org.incendo", "cloud-minecraft-extras").version("2.0.1")
-            library("commodore", "me.lucko", "commodore").version("2.2")
+            library("commodore", "me.lucko", "commodore").version("2.3")
 
             //Caching
             library("caffeine", "com.github.ben-manes.caffeine", "caffeine").version("3.3.1")
