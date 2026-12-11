@@ -16,7 +16,7 @@ dependencyResolutionManagement {
 
 
             version("hibernate", "7.4.13.Final")
-            version("jaxbRuntime", "4.0.9")
+            version("jaxbRuntime", "4.0.10")
             version("postgresql", "42.7.14")
 
             //Paper
